@@ -1,0 +1,21 @@
+{
+    "SAMPLE_RATE": 16000,
+    "CHUNK_SIZE": 1024,
+    "ENERGY_THRESHOLD": 0.01,
+    "MIN_SPEECH_DURATION": 0.3,
+    "SILENCE_DURATION": 1.2,
+    "WHISPER_MODEL": "small",
+    "WHISPER_DEVICE": "cuda",
+    "LLM_MODEL": "llama3.2:1b",
+    "LLM_HOST": "http://localhost:11434",
+    "TTS_VOICE": "af_heart",
+    "LOG_LEVEL": "INFO",
+    "LOG_FILE": "voice_assistant.log",
+    "HEALTH_CHECK_ENABLED": true,
+    "HEALTH_CHECK_INTERVAL": 30,
+    "METRICS_ENABLED": true,
+    "BUFFER_DURATION": 20.0,
+    "SOFT_BUFFER_LIMIT": 100.0,
+    "HARD_BUFFER_LIMIT": 150.0,
+    "EMERGENCY_BUFFER_LIMIT": 200.0
+}
